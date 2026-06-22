@@ -17,7 +17,7 @@
             "version": "3.10", // Puedes elegir 3.9, 3.10, etc.
             "installTools": true
         },
-        "ghcr.io/devcontainers/features/docker-in-docker:2": { // Opcional, pero útil
+        "ghcr.io/devcontainers/features/docker-in-docker:3": { // Opcional, pero útil
             "version": "latest",
             "moby": true
         }
